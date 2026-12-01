@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Данные и тяжёлые файлы (скачиваются/создаются заново)
+data/cache/
+data/flowers-102/
+*.pt
+*.pth
+
+# Node (сборка отчёта)
+node_modules/
+
+# Временные файлы Word/LibreOffice
+~$*
+*.tmp
